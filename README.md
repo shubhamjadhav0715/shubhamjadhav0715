@@ -1,5 +1,6 @@
 # 💫 About Me:
-I am currently learning MERN stack
+I am MERN stack devloper.
+
 
 
 ## 🌐 Socials:
