@@ -7,10 +7,12 @@
 
 **Full-Stack Developer · MERN · Three.js · Creative Development**
 
+[![Open SJ Universe 7.0](https://img.shields.io/badge/Open_SJ_Universe_7.0-7915bb?style=for-the-badge&logo=github)](https://shubhamjadhav0715.github.io/shubhamjadhav0715/)
+
+Explore the interactive developer dashboard, featured work, public GitHub analytics and contribution calendar.
+
 [![Portfolio](https://img.shields.io/badge/Explore_Portfolio-7e22ce?style=for-the-badge&logo=vercel)](https://shubham-premium-portfolio.vercel.app)
 [![Repositories](https://img.shields.io/badge/View_Repositories-211035?style=for-the-badge&logo=github)](https://github.com/shubhamjadhav0715?tab=repositories)
-
-**33 public repositories returned by GitHub search · Snapshot: 30 Nov 2026**
 
 Open to software development opportunities · Pune, India
 
@@ -38,9 +40,9 @@ BCA graduate from Savitribai Phule Pune University. I build modern web applicati
 
 - [Premium Portfolio](https://shubham-premium-portfolio.vercel.app) — Interactive multilingual portfolio.
 - [ShubhInvite](https://shubhinvite.netlify.app) — Digital wedding invitations.
-- SJ Nex — Digital services platform.
+- [SJ Nex](https://sjnex.netlify.app) — Digital services platform.
 - SJ Crypto Algo — Quantitative research and paper trading.
-- Personal AI Assistant — Personal automation concept.
+- [Personal AI Assistant](https://github.com/shubhamjadhav0715/JARVIS) — Personal automation concept.
 
 ## 04 / GitHub analytics
 
@@ -72,3 +74,9 @@ BCA graduate from Savitribai Phule Pune University. I build modern web applicati
 *Learn · Build · Innovate · Repeat*
 
 </div>
+
+## Dashboard source
+
+The standalone dashboard lives in [docs/](docs/). To preview it locally, run `python3 -m http.server --directory docs 8000` from this repository and visit `http://localhost:8000`.
+
+GitHub Pages uses the GitHub Actions publishing source. The deployment workflow refreshes public repository, searchable commit, language-byte, and GitHub-profile contribution data daily. The dated snapshot remains available if a refresh fails. Language totals exclude forks.

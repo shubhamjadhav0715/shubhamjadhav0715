@@ -1,0 +1,41 @@
+name: Deploy SJ Universe to Pages
+
+on:
+  push:
+    branches: [main]
+    paths: ['docs/**', 'scripts/refresh.py', '.github/workflows/pages.yml']
+  workflow_dispatch:
+  schedule:
+    - cron: '41 3 * * *'
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: sj-universe-pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - name: Refresh public GitHub data
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if ! python3 scripts/refresh.py; then
+            echo "::warning::GitHub refresh failed. Publishing the dated, verified snapshot."
+          fi
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+      - uses: actions/deploy-pages@v4
+        id: deployment

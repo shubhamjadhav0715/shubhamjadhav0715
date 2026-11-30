@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="SJ Universe 7.0, the developer dashboard of Shubham Jadhav. Explore projects, technology and public GitHub activity.">
+<meta name="theme-color" content="#0b0615">
+<title>SJ Universe 7.0 | Shubham Jadhav</title>
+<link rel="icon" href="media/favicon.svg">
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body id="top">
+<header>
+  <div class="nav-wrap">
+    <a class="brand" href="#top"><i>SJ</i><span> / &nbsp;Developer OS</span><small>v7.0</small></a>
+    <nav aria-label="Main navigation">
+      <a href="https://github.com/shubhamjadhav0715"><span aria-hidden="true">◉</span> GitHub</a>
+      <a href="#projects"><span aria-hidden="true">‹/›</span> Projects</a>
+      <a href="#about"><span aria-hidden="true">♙</span> About</a>
+      <a href="#analytics" aria-label="GitHub analytics"><img class="nav-icon" src="media/icons/chart-no-axes-combined.svg" alt=""></a>
+      <button type="button" id="terminal-open" aria-label="Open developer terminal">&gt;_</button>
+      <details class="menu"><summary aria-label="More navigation">•••</summary><div><a class="mobile-link" href="https://github.com/shubhamjadhav0715">GitHub</a><a class="mobile-link" href="#projects">Projects</a><a class="mobile-link" href="#about">About</a><a href="#technology">Technology</a><a href="#journey">My journey</a><a href="#connect">Let’s connect</a></div></details>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero" aria-labelledby="name">
+    <canvas id="particles" aria-hidden="true"></canvas>
+    <div class="portrait">
+      <a class="portrait-frame" href="media/portrait.jpg" aria-label="Open original portrait"><img src="media/portrait-cutout.webp" alt="Shubham Jadhav wearing a charcoal suit" width="456" height="605"></a>
+      <span class="portrait-badge" aria-hidden="true">SJ</span>
+    </div>
+    <div class="intro">
+      <span class="hello">👋 &nbsp;HELLO, I’M</span>
+      <h1 id="name">SHUBHAM <strong>JADHAV</strong><span class="hero-spark" aria-hidden="true">✦</span></h1>
+      <p class="roles">Full-Stack Developer &nbsp; | &nbsp; MERN Stack &nbsp; | &nbsp; Three.js Developer<br>Creative Developer &nbsp; | &nbsp; Problem Solver</p>
+      <p class="pitch">Building modern web applications, immersive experiences and automation solutions by combining technology, creativity and real world problem solving.</p>
+      <div class="pills"><span>♧ &nbsp;Pune, Maharashtra, India</span><span>◆ &nbsp;BCA – SPPU</span></div>
+      <div class="actions"><a href="https://github.com/shubhamjadhav0715?tab=repositories">◉ &nbsp; View Repositories &nbsp; »</a><a class="primary" href="https://shubham-premium-portfolio.vercel.app">♧ &nbsp; My Portfolio &nbsp; »</a></div>
+    </div>
+    <div class="hologram" aria-hidden="true"><img src="media/logo.webp" alt="" width="390" height="336"><i></i><i></i></div>
+  </section>
+
+  <section class="panel summary" aria-label="Developer at a glance">
+    <div class="metric"><i>‹/›</i><div><b data-stat="repos">—</b><small>Public Repositories</small></div></div>
+    <div class="metric"><i><img src="media/icons/network.svg" alt=""></i><div><b data-stat="commits">—</b><small>Public Commits</small></div></div>
+    <div class="metric"><i>⬡</i><div><b>5</b><small>Featured Projects</small></div></div>
+    <div class="metric"><i>☆</i><div><b data-stat="stars">—</b><small>Stars Earned</small></div></div>
+    <div class="metric"><i><img src="media/icons/flame.svg" alt=""></i><div><b>Active</b><small>Developer</small></div></div>
+    <div class="metric"><i>◎</i><div><b>Open to Work</b><small>Job &amp; Collaboration</small></div></div>
+  </section>
+
+  <div class="overview">
+    <section class="panel about" id="about">
+      <h2><i><img src="media/icons/user-round.svg" alt=""></i> About Me</h2>
+      <p>I’m a BCA graduate from SPPU with a passion for Full-Stack Development, 3D Web Experiences, AI, Automation and Algorithmic Trading. I love turning ideas into practical, scalable and user-centric digital products.</p>
+      <ul><li>Full-Stack Web Development</li><li>Three.js &amp; Interactive Web</li><li>AI &amp; Automation</li><li>Algorithmic Trading (Research)</li><li>Product &amp; Business Tech</li></ul>
+    </section>
+    <section class="panel technology" id="technology">
+      <h2><i><img src="media/icons/layers.svg" alt=""></i> Tech Universe</h2>
+      <div class="galaxy">
+        <div class="orbits" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <div class="core">MERN<br>Stack</div>
+        <div id="planets"></div>
+      </div>
+    </section>
+    <div class="tools">
+      <section class="panel"><h2><i><img src="media/icons/wrench.svg" alt=""></i> Tools &amp; Platforms</h2><div class="tiles" id="tools"></div></section>
+      <section class="panel"><h2><i><img src="media/icons/palette.svg" alt=""></i> Creative &amp; Design</h2><div class="tiles" id="design"></div></section>
+    </div>
+  </div>
+
+  <section class="panel projects" id="projects">
+    <div class="section-heading"><h2><i><img src="media/icons/rocket.svg" alt=""></i> Featured Projects</h2><a href="https://github.com/shubhamjadhav0715?tab=repositories">→ View All Repositories</a></div>
+    <div class="cards" id="project-cards"></div>
+  </section>
+
+  <div class="analytics" id="analytics">
+    <section class="panel">
+      <h2><i><img class="icon-github" src="media/icons/github.svg" alt=""></i> GitHub Analytics</h2>
+      <div class="stat-cards">
+        <div><i><img src="media/icons/layers.svg" alt=""></i><small>Total Repos</small><b data-stat="repos">—</b></div>
+        <div><i><img src="media/icons/network.svg" alt=""></i><small>Public Commits</small><b data-stat="commits">—</b></div>
+        <div><i>☆</i><small>Total Stars</small><b data-stat="stars">—</b></div>
+      </div>
+      <div class="activity"><h3>Coding Activity (Last 12 Months)</h3><div id="bars" aria-label="Public contributions by month"></div></div>
+    </section>
+    <div class="contributions">
+      <section class="panel calendar-panel">
+        <h2><i><img src="media/icons/calendar-days.svg" alt=""></i> <a href="https://github.com/shubhamjadhav0715?tab=overview">Contribution Calendar</a></h2>
+        <div class="calendar-view">
+          <div class="weekdays" aria-hidden="true"><span>Mon</span><span>Wed</span><span>Fri</span></div>
+          <div><div id="months" aria-hidden="true"></div><div id="calendar" aria-label="GitHub contributions by day"></div></div>
+        </div>
+        <p id="calendar-note" role="status">Loading GitHub contribution data…</p>
+      </section>
+      <section class="panel streaks" aria-label="Contribution streaks">
+        <div><i><img src="media/icons/flame.svg" alt=""></i><small>Current Streak</small><b id="current">—</b></div>
+        <div><i><img src="media/icons/trophy.svg" alt=""></i><small>Longest Streak</small><b id="longest">—</b></div>
+      </section>
+    </div>
+    <section class="panel languages"><h2><i>‹/›</i> Top Languages</h2><ul id="languages"></ul><small>Public repository code bytes, excluding forks</small></section>
+  </div>
+
+  <div class="closing">
+    <section class="panel journey" id="journey">
+      <h2><i><img src="media/icons/flag.svg" alt=""></i> My Journey</h2>
+      <ol>
+        <li><i><img src="media/icons/graduation-cap.svg" alt=""></i><strong>2020</strong><span>10th<br>82%</span></li>
+        <li><i><img src="media/icons/graduation-cap.svg" alt=""></i><strong>2022</strong><span>12th<br>71%</span></li>
+        <li><i><img src="media/icons/graduation-cap.svg" alt=""></i><strong>2025</strong><span>BCA – SPPU<br>CGPA 7.14</span></li>
+        <li><i><img src="media/icons/laptop.svg" alt=""></i><strong>Now</strong><span>Full-Stack Developer<br>Building &amp; Exploring</span></li>
+      </ol>
+    </section>
+    <section class="panel connect" id="connect">
+      <h2><i><img src="media/icons/send.svg" alt=""></i> Let’s Connect</h2><div id="socials" class="socials"></div>
+      <p>📍 Pune, India <span aria-hidden="true">|</span> <a href="mailto:shubhamjadhav0715@gmail.com">✉ &nbsp;shubhamjadhav0715@gmail.com</a></p>
+    </section>
+  </div>
+</main>
+<footer><div class="footer-wrap"><a class="brand" href="#top"><i>SJ</i><strong>Shubham Jadhav</strong></a><span>Software Engineer &nbsp; | &nbsp; Full-Stack Developer &nbsp; | &nbsp; Creative Developer</span><b>Learn &nbsp; · &nbsp; Build &nbsp; · &nbsp; Innovate &nbsp; · &nbsp; Repeat &nbsp; ‹/›</b></div></footer>
+<dialog id="terminal">
+  <div class="section-heading"><h2>Developer Terminal</h2><form method="dialog"><button aria-label="Close terminal">×</button></form></div>
+  <div id="terminal-output" role="log">Type help to see commands.</div>
+  <form id="command"><label for="terminal-input">sj@universe:~$</label><input id="terminal-input" autocomplete="off" spellcheck="false" autofocus></form>
+</dialog>
+</body>
+</html>
