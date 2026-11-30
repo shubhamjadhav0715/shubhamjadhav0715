@@ -44,7 +44,7 @@ I’m a BCA graduate from Savitribai Phule Pune University in Pune, India. I bui
 
 ## GitHub analytics & contribution calendar
 
-<a href="https://shubhamjadhav0715.github.io/shubhamjadhav0715/#analytics"><img src="assets/universe/analytics.svg" width="100%" alt="GitHub snapshot from November 30, 2026. 33 public repositories, 712 searchable public commits, 2 stars, and 1,364 profile contributions across 366 days." /></a>
+<a href="https://shubhamjadhav0715.github.io/shubhamjadhav0715/#analytics"><img src="assets/universe/contribution-calendar.svg" width="100%" alt="GitHub snapshot from November 30, 2026. 33 public repositories, 712 searchable public commits, 2 stars, and 1,364 profile contributions across 366 days." /></a>
 
 **Verified GitHub snapshot · 30 Nov 2026**<br>
 33 public repositories · 712 searchable public commits · 2 stars earned · 1,364 GitHub profile contributions from 30 Nov 2025 through 30 Nov 2026.
