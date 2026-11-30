@@ -1,67 +1,74 @@
-<!-- SJ Universe / original repository-hosted artwork -->
+<!-- SJ Universe 7.0 -->
 <div align="center">
 
-<img src="assets/universe-hero.svg" width="100%" alt="Shubham Jadhav — Engineering meets imagination"/>
+<img src="assets/cinematic-hero.svg" width="100%" alt="SJ Universe 7.0 — Shubham Jadhav, Full-stack developer"/>
 
-**Full-stack developer · Creative frontend · Three.js**
+<img src="https://avatars.githubusercontent.com/u/228349561?v=4" width="150" alt="Current GitHub profile portrait"/>
 
-[Portfolio](https://shubham-premium-portfolio.vercel.app) · [LinkedIn](https://linkedin.com/in/shubhamjadhav7066149532) · [Repositories](https://github.com/shubhamjadhav0715?tab=repositories)
+**Full-Stack Developer · MERN · Three.js · Creative Development**
+
+[![Portfolio](https://img.shields.io/badge/Explore_Portfolio-7e22ce?style=for-the-badge&logo=vercel)](https://shubham-premium-portfolio.vercel.app)
+[![Repositories](https://img.shields.io/badge/View_Repositories-211035?style=for-the-badge&logo=github)](https://github.com/shubhamjadhav0715?tab=repositories)
+
+**33 public repositories returned by GitHub search · Snapshot: 30 Nov 2026**
+
+Open to software development opportunities · Pune, India
 
 </div>
 
-## 01 / The person behind the pixels
+## 01 / About me
 
-I'm Shubham, a BCA graduate from Savitribai Phule Pune University, based in Pune, India. I build web experiences with the MERN stack and explore the intersection of software, design and automation.
+BCA graduate from Savitribai Phule Pune University. I build modern web applications and creative digital experiences, and explore AI, automation and quantitative research.
 
-```text
-$ sj --mission
-  BUILD    Useful digital products
-  EXPLORE  AI, automation and creative computing
-  LEARN    Better software engineering
-```
+## 02 / Tech universe
 
-Open to software development opportunities and collaboration.
+<img src="assets/cinematic-tech.svg" width="100%" alt="MERN technology galaxy and developer tools"/>
 
-## 02 / A universe of ideas
+**Frontend:** HTML, CSS, JavaScript, React, Next.js, Three.js, Bootstrap, AngularJS, jQuery
 
-<img src="assets/project-constellation.svg" width="100%" alt="Five projects connected to the SJ developer identity"/>
-
-| Project | What it explores |
-|---|---|
-| [01 / Portfolio](https://shubham-premium-portfolio.vercel.app) | Interactive, multilingual web experiences |
-| [02 / ShubhInvite](https://shubhinvite.netlify.app) | Digital wedding invitations |
-| 03 / SJ Nex | Digital services platform |
-| 04 / SJ Crypto Algo | Quantitative research and paper trading |
-| 05 / Personal AI | Personal automation companion concept |
-
-## 03 / My technology systems
-
-<img src="assets/technology-systems.svg" width="100%" alt="Frontend, backend, database and deployment technology systems"/>
-
-**Interface:** HTML, CSS, JavaScript, React, Next.js, Three.js, Bootstrap, AngularJS, jQuery
-
-**Application:** Node.js, Express, PHP, EJS
+**Backend:** Node.js, Express, PHP, EJS
 
 **Data:** MongoDB, MySQL, PostgreSQL
 
-**Tools and exploration:** Git, GitHub, GitHub Actions, VS Code, Vercel, Netlify, Python, Java, C, Selenium, Lightroom
+**Tools and exploration:** Git, GitHub Actions, VS Code, Vercel, Netlify, Python, Java, C, Selenium, Lightroom
 
-## 04 / Signal from the source
+## 03 / Featured projects
 
-Explore my actual public work and contribution history directly on GitHub.
+<img src="assets/cinematic-projects.svg" width="100%" alt="Five selected project artworks"/>
 
-[Public repositories](https://github.com/shubhamjadhav0715?tab=repositories) · [Contribution activity](https://github.com/shubhamjadhav0715?tab=overview)
+- [Premium Portfolio](https://shubham-premium-portfolio.vercel.app) — Interactive multilingual portfolio.
+- [ShubhInvite](https://shubhinvite.netlify.app) — Digital wedding invitations.
+- SJ Nex — Digital services platform.
+- SJ Crypto Algo — Quantitative research and paper trading.
+- Personal AI Assistant — Personal automation concept.
 
-## 05 / Start a conversation
+## 04 / GitHub analytics
 
-[LinkedIn](https://linkedin.com/in/shubhamjadhav7066149532) · [Email](mailto:shubhamjadhav0715@gmail.com) · [Instagram](https://instagram.com/Itzz_shubzz_07)
+<div align="center">
+
+<img width="100%" alt="GitHub contribution activity" src="https://github-readme-activity-graph.vercel.app/graph?username=shubhamjadhav0715&amp;bg_color=0D0718&amp;color=C084FC&amp;line=A855F7&amp;point=FFFFFF&amp;area=true&amp;hide_border=true"/>
+
+<img width="100%" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=shubhamjadhav0715&amp;show_icons=true&amp;theme=midnight-purple&amp;hide_border=true"/>
+<img width="100%" alt="Repository language distribution" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shubhamjadhav0715&amp;layout=compact&amp;theme=midnight-purple&amp;hide_border=true"/>
+
+</div>
+
+[Native contribution calendar and activity](https://github.com/shubhamjadhav0715?tab=overview) · [Public repositories](https://github.com/shubhamjadhav0715?tab=repositories)
+
+## 05 / My journey
+
+<img src="assets/cinematic-journey.svg" width="100%" alt="2020 school, 2022 junior college, 2025 BCA, current development journey"/>
+
+## 06 / Let's connect
+
+[LinkedIn](https://linkedin.com/in/shubhamjadhav7066149532) · [Instagram](https://instagram.com/Itzz_shubzz_07) · [Email](mailto:shubhamjadhav0715@gmail.com) · [Portfolio](https://shubham-premium-portfolio.vercel.app)
 
 ---
 
 <div align="center">
 
-**S J / Engineering meets imagination.**
+**SJ UNIVERSE / 7.0**
 
-*Learn. Build. Innovate. Repeat.*
+*Learn · Build · Innovate · Repeat*
 
 </div>
