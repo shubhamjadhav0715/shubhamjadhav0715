@@ -1,82 +1,71 @@
-<!-- SJ Universe 7.0 -->
+<!-- SJ Universe 7.0 profile -->
 <div align="center">
-
-<img src="assets/cinematic-hero.svg" width="100%" alt="SJ Universe 7.0 — Shubham Jadhav, Full-stack developer"/>
-
-<img src="https://avatars.githubusercontent.com/u/228349561?v=4" width="150" alt="Current GitHub profile portrait"/>
-
-**Full-Stack Developer · MERN · Three.js · Creative Development**
-
-[![Open SJ Universe 7.0](https://img.shields.io/badge/Open_SJ_Universe_7.0-7915bb?style=for-the-badge&logo=github)](https://shubhamjadhav0715.github.io/shubhamjadhav0715/)
-
-Explore the interactive developer dashboard, featured work, public GitHub analytics and contribution calendar.
-
-[![Portfolio](https://img.shields.io/badge/Explore_Portfolio-7e22ce?style=for-the-badge&logo=vercel)](https://shubham-premium-portfolio.vercel.app)
-[![Repositories](https://img.shields.io/badge/View_Repositories-211035?style=for-the-badge&logo=github)](https://github.com/shubhamjadhav0715?tab=repositories)
-
-Open to software development opportunities · Pune, India
-
+  <img src="assets/universe/hero.svg" width="100%" alt="SJ Universe 7.0. Shubham Jadhav in a violet holographic portrait frame beside the orbital SJ emblem." />
+  <p><strong>Shubham Jadhav · Full-Stack Developer · MERN · Three.js</strong></p>
+  <p>
+    <a href="https://shubhamjadhav0715.github.io/shubhamjadhav0715/"><img src="assets/universe/dashboard-link.svg" width="600" alt="Open SJ Universe 7.0 Dashboard" /></a>
+  </p>
 </div>
 
-## 01 / About me
+<p align="center">
+  <a href="https://shubhamjadhav0715.github.io/shubhamjadhav0715/"><strong>Launch the interactive dashboard</strong></a>
+  · <a href="https://shubham-premium-portfolio.vercel.app">Portfolio</a>
+  · <a href="https://github.com/shubhamjadhav0715?tab=repositories">Repositories</a>
+</p>
 
-BCA graduate from Savitribai Phule Pune University. I build modern web applications and creative digital experiences, and explore AI, automation and quantitative research.
+## About me
 
-## 02 / Tech universe
+I’m a BCA graduate from Savitribai Phule Pune University in Pune, India. I build full-stack applications and immersive web experiences, and explore AI, automation, and quantitative research. I’m open to software development opportunities and collaboration.
 
-<img src="assets/cinematic-tech.svg" width="100%" alt="MERN technology galaxy and developer tools"/>
+## Tech universe
 
-**Frontend:** HTML, CSS, JavaScript, React, Next.js, Three.js, Bootstrap, AngularJS, jQuery
+<a href="https://shubhamjadhav0715.github.io/shubhamjadhav0715/#technology"><img src="assets/universe/technology.svg" width="100%" alt="MERN Stack technology galaxy with orbiting React, Node.js, Express, MongoDB, MySQL, Next.js, Three.js, JavaScript, HTML and CSS" /></a>
 
-**Backend:** Node.js, Express, PHP, EJS
+**Frontend** · HTML, CSS, JavaScript, React, Next.js, Three.js, Bootstrap, AngularJS, jQuery<br>
+**Backend and data** · Node.js, Express, PHP, EJS, MongoDB, MySQL, PostgreSQL<br>
+**Tools and design** · Git, GitHub Actions, VS Code, Vercel, Netlify, Selenium, Lightroom, Figma, Canva<br>
+**Languages and exploration** · Python, Java, C, AI, automation, algorithmic trading research
 
-**Data:** MongoDB, MySQL, PostgreSQL
+## Featured projects
 
-**Tools and exploration:** Git, GitHub Actions, VS Code, Vercel, Netlify, Python, Java, C, Selenium, Lightroom
+<p align="center">
+  <a href="https://shubham-premium-portfolio.vercel.app"><img width="48%" src="assets/universe/project-portfolio.svg" alt="Premium Portfolio 3.0" /></a>
+  <a href="https://shubhinvite.netlify.app"><img width="48%" src="assets/universe/project-invite.svg" alt="ShubhInvite" /></a>
+  <a href="https://sjnex.netlify.app"><img width="48%" src="assets/universe/project-nex.svg" alt="SJ Nex" /></a>
+  <a href="https://shubhamjadhav0715.github.io/shubhamjadhav0715/#projects"><img width="48%" src="assets/universe/project-crypto.svg" alt="Explore the SJ Crypto Algo research summary in the dashboard" /></a>
+  <a href="https://github.com/shubhamjadhav0715/JARVIS"><img width="48%" src="assets/universe/project-assistant.svg" alt="Personal AI Assistant" /></a>
+</p>
 
-## 03 / Featured projects
+- [Premium Portfolio 3.0](https://shubham-premium-portfolio.vercel.app) · Interactive multilingual developer portfolio.
+- [ShubhInvite](https://shubhinvite.netlify.app) · Digital wedding invitations.
+- [SJ Nex](https://sjnex.netlify.app) · Digital services and web development platform.
+- **SJ Crypto Algo** · Strategy research, backtesting, and paper trading.
+- [Personal AI Assistant](https://github.com/shubhamjadhav0715/JARVIS) · Personal productivity and automation assistant.
 
-<img src="assets/cinematic-projects.svg" width="100%" alt="Five selected project artworks"/>
+## GitHub analytics & contribution calendar
 
-- [Premium Portfolio](https://shubham-premium-portfolio.vercel.app) — Interactive multilingual portfolio.
-- [ShubhInvite](https://shubhinvite.netlify.app) — Digital wedding invitations.
-- [SJ Nex](https://sjnex.netlify.app) — Digital services platform.
-- SJ Crypto Algo — Quantitative research and paper trading.
-- [Personal AI Assistant](https://github.com/shubhamjadhav0715/JARVIS) — Personal automation concept.
+<a href="https://shubhamjadhav0715.github.io/shubhamjadhav0715/#analytics"><img src="assets/universe/analytics.svg" width="100%" alt="GitHub snapshot from November 30, 2026. 33 public repositories, 712 searchable public commits, 2 stars, and 1,364 profile contributions across 366 days." /></a>
 
-## 04 / GitHub analytics
+**Verified GitHub snapshot · 30 Nov 2026**<br>
+33 public repositories · 712 searchable public commits · 2 stars earned · 1,364 GitHub profile contributions from 30 Nov 2025 through 30 Nov 2026.
 
-<div align="center">
+[Dashboard analytics](https://shubhamjadhav0715.github.io/shubhamjadhav0715/#analytics) · [GitHub contribution activity](https://github.com/shubhamjadhav0715?tab=overview) · [Current GitHub data feed](https://shubhamjadhav0715.github.io/shubhamjadhav0715/github-data.json)
 
-<img width="100%" alt="GitHub contribution activity" src="https://github-readme-activity-graph.vercel.app/graph?username=shubhamjadhav0715&amp;bg_color=0D0718&amp;color=C084FC&amp;line=A855F7&amp;point=FFFFFF&amp;area=true&amp;hide_border=true"/>
+## My journey
 
-<img width="100%" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=shubhamjadhav0715&amp;show_icons=true&amp;theme=midnight-purple&amp;hide_border=true"/>
-<img width="100%" alt="Repository language distribution" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shubhamjadhav0715&amp;layout=compact&amp;theme=midnight-purple&amp;hide_border=true"/>
+<img src="assets/universe/journey.svg" width="100%" alt="2020: 10th standard, 82%. 2022: 12th standard, 71%. 2025: BCA at SPPU, 7.14 CGPA. Now: Full-Stack Developer." />
 
-</div>
+## Let’s connect
 
-[Native contribution calendar and activity](https://github.com/shubhamjadhav0715?tab=overview) · [Public repositories](https://github.com/shubhamjadhav0715?tab=repositories)
+[GitHub](https://github.com/shubhamjadhav0715) · [LinkedIn](https://linkedin.com/in/shubhamjadhav7066149532) · [Instagram](https://instagram.com/Itzz_shubzz_07) · [Email](mailto:shubhamjadhav0715@gmail.com) · [Portfolio](https://shubham-premium-portfolio.vercel.app)
 
-## 05 / My journey
+<img src="assets/universe/footer.svg" width="100%" alt="SJ Universe 7.0. Learn, Build, Innovate, Repeat." />
 
-<img src="assets/cinematic-journey.svg" width="100%" alt="2020 school, 2022 junior college, 2025 BCA, current development journey"/>
+<details>
+<summary>Dashboard source and local preview</summary>
 
-## 06 / Let's connect
-
-[LinkedIn](https://linkedin.com/in/shubhamjadhav7066149532) · [Instagram](https://instagram.com/Itzz_shubzz_07) · [Email](mailto:shubhamjadhav0715@gmail.com) · [Portfolio](https://shubham-premium-portfolio.vercel.app)
-
----
-
-<div align="center">
-
-**SJ UNIVERSE / 7.0**
-
-*Learn · Build · Innovate · Repeat*
-
-</div>
-
-## Dashboard source
-
-The standalone dashboard lives in [docs/](docs/). To preview it locally, run `python3 -m http.server --directory docs 8000` from this repository and visit `http://localhost:8000`.
+The standalone dashboard lives in [docs/](docs/). From this repository, run `python3 -m http.server --directory docs 8000` and visit `http://localhost:8000`.
 
 GitHub Pages uses the GitHub Actions publishing source. The deployment workflow refreshes public repository, searchable commit, language-byte, and GitHub-profile contribution data daily. The dated snapshot remains available if a refresh fails. Language totals exclude forks.
+
+</details>

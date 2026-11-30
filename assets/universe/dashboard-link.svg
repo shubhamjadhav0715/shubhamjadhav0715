@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 68" width="600" height="68" font-family="system-ui,sans-serif">
+<defs>
+  <linearGradient id="panel" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#1b112c"/><stop offset=".54" stop-color="#0b091a"/><stop offset="1" stop-color="#2a1245"/></linearGradient>
+  <linearGradient id="violet" x1="0" x2="0" y1="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#ffd2ff"/><stop offset=".55" stop-color="#c365ff"/><stop offset="1" stop-color="#8a28db"/></linearGradient>
+  <linearGradient id="edge"><stop stop-color="#60398c"/><stop offset=".52" stop-color="#dd8aff"/><stop offset="1" stop-color="#63308c"/></linearGradient>
+  <radialGradient id="flare"><stop stop-color="#7d28c3" stop-opacity=".8"/><stop offset="1" stop-color="#451d94" stop-opacity="0"/></radialGradient>
+  
+</defs>
+<style>
+  .spark { animation: pulse 3.8s ease-in-out infinite alternate }
+  .spark:nth-child(3n) {animation-delay:-1.4s}
+  .runner {stroke-dasharray:13 360;animation: orbit 8s linear infinite}
+  @keyframes pulse { from {opacity:.32} to {opacity:1} }
+  @keyframes orbit {to {stroke-dashoffset:-746}}
+  @media(prefers-reduced-motion:reduce) {.spark,.runner {animation:none}}
+</style>
+<rect x="1" y="1" width="598" height="66" rx="18" fill="url(#panel)" stroke="url(#edge)"/>
+
+<path d="M26 15h27l10 10v18L53 53H26l-10-10V25z" fill="#582387" stroke="#de89ff"/>
+<path d="m33 25 10 9-10 9m12 0h9" fill="none" stroke="#fce3ff" stroke-width="2.5"/>
+<text x="79" y="43" font-size="27" font-weight="810" fill="#f8e8ff">Open SJ Universe 7.0 Dashboard</text>
+<path d="M543 34h25m-9-9 9 9-9 9" fill="none" stroke="#e487ff" stroke-width="2.5"/>
+
+</svg>
