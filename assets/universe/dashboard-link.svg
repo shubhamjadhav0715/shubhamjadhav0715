@@ -4,7 +4,7 @@
   <linearGradient id="violet" x1="0" x2="0" y1="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#ffd2ff"/><stop offset=".55" stop-color="#c365ff"/><stop offset="1" stop-color="#8a28db"/></linearGradient>
   <linearGradient id="edge"><stop stop-color="#60398c"/><stop offset=".52" stop-color="#dd8aff"/><stop offset="1" stop-color="#63308c"/></linearGradient>
   <radialGradient id="flare"><stop stop-color="#7d28c3" stop-opacity=".8"/><stop offset="1" stop-color="#451d94" stop-opacity="0"/></radialGradient>
-  
+
 </defs>
 <style>
   .spark { animation: pulse 3.8s ease-in-out infinite alternate }
