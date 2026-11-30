@@ -1,81 +1,39 @@
-
-<!-- PREMIUM GITHUB PROFILE README -->
-
+<!-- SJ Developer OS v5 -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,50:4B0082,100:9333EA&height=220&section=header&text=Shubham%20Jadhav&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Creative%20Developer&descAlignY=58&descSize=18"/>
+<img src="assets/sj-developer-os.svg" width="100%" alt="Shubham Jadhav — SJ Developer OS"/>
 
-<a href="https://github.com/shubhamjadhav0715">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;MERN+Stack+Developer;Three.js+Developer;Creative+Frontend+Developer;Building+Digital+Experiences;Always+Learning+New+Technologies" alt="Typing SVG"/>
-</a>
+[![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel)](https://shubham-premium-portfolio.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/shubhamjadhav7066149532)
+[![Repositories](https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github)](https://github.com/shubhamjadhav0715?tab=repositories)
 
-<br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=shubhamjadhav0715&label=PROFILE+VIEWS&color=9333ea&style=for-the-badge)
-![Open to Work](https://img.shields.io/badge/OPEN_TO-WORK-22C55E?style=for-the-badge)
-![Location](https://img.shields.io/badge/PUNE-INDIA-9333EA?style=for-the-badge)
-
-<br/>
-
-<a href="https://shubham-premium-portfolio.vercel.app">
-<img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-7C3AED?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-<a href="https://linkedin.com/in/shubhamjadhav7066149532">
-<img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+**Open to software development opportunities · Pune, India**
 
 </div>
 
----
+## 01 / Developer profile
 
-## 👨‍💻 About Me
+I'm a BCA graduate from Savitribai Phule Pune University, focused on MERN-stack applications, creative frontend development and Three.js. I enjoy turning ideas into useful digital products and exploring automation.
 
-I'm **Shubham Jadhav**, a passionate Full-Stack Developer from Pune, India, with a Bachelor's degree in Computer Applications from Savitribai Phule Pune University.
-
-I enjoy building modern web applications, immersive digital experiences, and intelligent automation solutions by combining technology, creativity, and problem-solving.
-
-- 🎓 BCA Graduate — Savitribai Phule Pune University
-- 💻 Passionate about Full-Stack Web Development
-- 🌐 Building interactive experiences with Three.js
-- 🤖 Exploring AI, Automation and Algorithmic Trading
-- 🚀 Developing innovative digital products
-- 🌱 Continuously learning and improving my skills
-- 🤝 Open to job opportunities and collaborations
-- 📍 Based in Pune, Maharashtra, India
-
-> "Don't just write code. Build experiences that make a difference."
-
----
-
-## ⚡ Developer Identity
-
-```javascript
-const shubham = {
-    name: "Shubham Jadhav",
-    location: "Pune, India",
-    education: "Bachelor of Computer Applications",
-    roles: [
-        "Full-Stack Developer",
-        "MERN Stack Developer",
-        "Three.js Developer",
-        "Creative Developer"
-    ],
-    interests: [
-        "Web Development",
-        "Artificial Intelligence",
-        "Automation",
-        "Algorithmic Trading",
-        "UI/UX Design"
-    ],
-    currentFocus: "Building innovative digital products",
-    openToWork: true,
-    mindset: "Learn. Build. Innovate. Repeat."
-};
+```text
+sj@developer:~$ current-focus
+  BUILD    Full-stack applications & creative interfaces
+  EXPLORE  AI, automation & quantitative research
+  LEARN    Software architecture & engineering practices
 ```
 
----
+## 02 / Selected work
 
-## 💻 Technology Stack
+| Project | Focus | Explore |
+|---|---|---|
+| Premium Portfolio | Interactive, multilingual developer portfolio | [Website](https://shubham-premium-portfolio.vercel.app) |
+| ShubhInvite | Digital wedding invitations | [Website](https://shubhinvite.netlify.app) |
+| SJ Nex | Digital services platform | Project |
+| SJ Crypto Algo | Algorithmic trading research; no live profitability claim | Research |
+| Personal AI Assistant | Personal automation companion | Concept |
+
+## 03 / Technology toolkit
+
 
 ### 🎨 Frontend Development
 
@@ -124,82 +82,24 @@ const shubham = {
 
 ---
 
-## 🚀 Featured Projects
 
-| Project | Description | Status |
-| :--- | :--- | :--- |
-| 🌐 **Premium Portfolio 3.0** | Interactive developer portfolio with modern animations and multilingual support | 🟢 Live |
-| 💍 **ShubhInvite** | Premium digital wedding invitation platform | 🟢 Live |
-| 🏢 **SJ Nex** | Digital services and technology business platform | 🚀 Development |
-| 📈 **SJ Crypto Algo** | Algorithmic trading research and paper-trading system | 🧪 Research |
-| 🤖 **Personal AI Assistant** | Personalized AI companion and automation concept | 💡 Planned |
+## 04 / GitHub activity
 
 <div align="center">
 
-<a href="https://shubham-premium-portfolio.vercel.app">
-<img src="https://img.shields.io/badge/VIEW_PORTFOLIO-9333EA?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
+<img width="49%" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=shubhamjadhav0715&amp;show_icons=true&amp;theme=midnight-purple&amp;hide_border=true"/>
+<img width="49%" alt="Contribution streak" src="https://nirzak-streak-stats.vercel.app/?user=shubhamjadhav0715&amp;theme=midnight-purple&amp;hide_border=true"/>
 
-<a href="https://shubhinvite.netlify.app">
-<img src="https://img.shields.io/badge/VIEW_SHUBHINVITE-C49A45?style=for-the-badge&logo=netlify&logoColor=white"/>
-</a>
+<img width="65%" alt="Repository language distribution" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shubhamjadhav0715&amp;layout=compact&amp;theme=midnight-purple&amp;hide_border=true"/>
 
-<a href="https://github.com/shubhamjadhav0715?tab=repositories">
-<img src="https://img.shields.io/badge/ALL_REPOSITORIES-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<img width="100%" alt="Contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=shubhamjadhav0715&amp;bg_color=0D0718&amp;color=C084FC&amp;line=A855F7&amp;point=FFFFFF&amp;area=true&amp;hide_border=true"/>
 
 </div>
 
----
+[View native GitHub activity](https://github.com/shubhamjadhav0715)
 
-## 📊 GitHub Analytics
+## 05 / Connect
 
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=shubhamjadhav0715&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0D0718&title_color=A855F7&icon_color=A855F7&text_color=FFFFFF&rank_icon=github"/>
-
-<img width="49%" src="https://nirzak-streak-stats.vercel.app/?user=shubhamjadhav0715&theme=midnight-purple&hide_border=true&background=0D0718"/>
-
-<br/><br/>
-
-<img width="65%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shubhamjadhav0715&layout=compact&theme=midnight-purple&hide_border=true&bg_color=0D0718&title_color=A855F7&text_color=FFFFFF"/>
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=shubhamjadhav0715&bg_color=0D0718&color=C084FC&line=A855F7&point=FFFFFF&area=true&hide_border=true"/>
-
-</div>
-
----
-
-## 🏆 GitHub Achievements
-
-<div align="center">
-
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=shubhamjadhav0715&theme=onestar&no-frame=true&no-bg=true&margin-w=8&column=6"/>
-
-</div>
-
----
-
-## 🎯 Current Focus
-
-- Building scalable full-stack web applications
-- Creating premium interactive user experiences
-- Exploring artificial intelligence and automation
-- Researching quantitative trading strategies
-- Improving software architecture and development skills
-- Contributing to meaningful software projects
-
----
-
-## 🌐 Let's Connect
 
 <div align="center">
 
@@ -225,18 +125,9 @@ const shubham = {
 
 </div>
 
----
 
 <div align="center">
 
-### 💜 Turning Ideas Into Digital Reality
-
-**Learn. Build. Innovate. Repeat.**
-
-⭐ Feel free to explore my repositories and connect with me!
-
-**Designed with passion by Shubham Jadhav**
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,50:4B0082,100:9333EA&height=120&section=footer"/>
+**SJ / Learn. Build. Innovate. Repeat.**
 
 </div>
