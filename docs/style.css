@@ -188,9 +188,8 @@ dialog button{background:#372057;border:0;border-radius:.3rem}
 .nav-icon{width:1.12rem;height:1.12rem;vertical-align:middle}
 .hero::before{background:radial-gradient(ellipse at 12% 47%,#230945,transparent 32%),radial-gradient(ellipse at 69% 17%,#22096d88,transparent 28%)}
 h1 strong{display:inline-block}
-h1 strong::before{content:"";display:block}
 .hero-spark{display:inline-grid;vertical-align:20%;place-items:center;font:700 .47em/1 Arial,sans-serif;width:1.5em;height:1.5em;margin-left:.55em;background:linear-gradient(145deg,#f49eff,#a92ff3 62%,#4a1489);clip-path:polygon(30% 0,70% 0,100% 30%,100% 70%,70% 100%,30% 100%,0 70%,0 30%)}
-@media(min-width:651px){h1 strong{display:block;width:max-content}h1 strong::before{content:none}.hero-spark{position:absolute;top:6.9rem;left:18.95rem}}
+@media(min-width:651px){.name-last{display:flex;align-items:center;gap:.22em}.hero-spark{margin-left:0}}
 .project-arrow{width:.78rem;height:.78rem;flex:none;display:inline-block;background:currentColor;clip-path:polygon(46% 9%,92% 9%,92% 55%,78% 55%,78% 32%,48% 62%,38% 52%,68% 23%,46% 23%,46% 9%,31% 15%,31% 28%,19% 28%,19% 80%,71% 80%,71% 67%,84% 67%,84% 93%,6% 93%,6% 15%,31% 15%)}
 @media(min-width:961px){
   .tools .panel{padding-block:.49rem .54rem}
